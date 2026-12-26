@@ -1,0 +1,5 @@
+﻿unit_serial,channel,trim,initial_resistance_ohms,adjustment_turns_and_direction,final_VCA_DC_V,final_VCA_signal_Vpp,status,evidence_filename,notes
+,1,RV104,,,,,NOT_RUN,,
+,2,RV204,,,,,NOT_RUN,,
+,3,RV304,,,,,NOT_RUN,,
+,4,RV404,,,,,NOT_RUN,,

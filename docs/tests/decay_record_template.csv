@@ -1,0 +1,13 @@
+﻿unit_serial,room_size,actual_f1_kHz,actual_f2_kHz,actual_f3_kHz,actual_f4_kHz,decay,output,input_Vpp,burst_ms,tone,input_gain,mix,CV_V,CV_level,load_kohm,capture_s,first_arrival_ms,max_wet_window_rms_V,quiet_noise_rms_V,time_to_minus20dB_s,time_to_minus40dB_s,continues_without_input,clipping,status,evidence_filename,notes
+,CW,,,,,CCW,WET OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,CW,,,,,CCW,MIX OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,CW,,,,,mid,WET OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,CW,,,,,mid,MIX OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,CW,,,,,CW,WET OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,CW,,,,,CW,MIX OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,other documented in-range,,,,,CCW,WET OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,other documented in-range,,,,,CCW,MIX OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,other documented in-range,,,,,mid,WET OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,other documented in-range,,,,,mid,MIX OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,other documented in-range,,,,,CW,WET OUT,,,,,,,,,,,,,,,,,NOT_RUN,,
+,other documented in-range,,,,,CW,MIX OUT,,,,,,,,,,,,,,,,,NOT_RUN,,

@@ -1,0 +1,15 @@
+ref,channel,function,value,pin1,pin2,pin3,rear_screw_x_mm,rear_screw_y_mm,screw_coordinate,adjustment
+RV101,1,Output balance,20k,/BBD 1/OUT2_1,/BBD 1/BBD_TP1,/BBD 1/OUT1_1,63.03,39.8,Estimated; locate actual screw on body,"Minimize clock ripple at TP11, no input"
+RV102,1,Clock ratio offset,100k,VPLUS,/BBD 1/CLK_OFFSET1,VMINUS,56.935,42.95,Estimated; locate actual screw on body,Set TP12 / TP42 ratio at ROOM SIZE CW
+RV103,1,Clock ratio gain,100k,GND,/BBD 1/CLK_GAIN1,/BBD 1/CLK_GAIN1,50.84,42.95,Estimated; locate actual screw on body,Set TP12 / TP42 ratio at ROOM SIZE 11 o’clock
+RV104,1,Feedback gain,2M,/BBD 1/VCA_RAW1,/BBD 1/VCA_SUM1,/BBD 1/VCA_SUM1,74.19,40.96,Estimated; locate actual screw on body,Preset low resistance 1–2 before mounting; iterative acoustic/electrical decay; monitor TP13
+RV201,2,Output balance,20k,/BBD 2/OUT2_2,/BBD 2/BBD_TP2,/BBD 2/OUT1_2,20.145,31.8,Estimated; locate actual screw on body,"Minimize clock ripple at TP21, no input"
+RV202,2,Clock ratio offset,100k,VPLUS,/BBD 2/CLK_OFFSET2,VMINUS,14.05,28.99,Estimated; locate actual screw on body,Set TP22 / TP42 ratio at ROOM SIZE CW
+RV203,2,Clock ratio gain,100k,GND,/BBD 2/CLK_GAIN2,/BBD 2/CLK_GAIN2,14.05,39.56,Estimated; locate actual screw on body,Set TP22 / TP42 ratio at ROOM SIZE 11 o’clock
+RV204,2,Feedback gain,2M,/BBD 2/VCA_RAW2,/BBD 2/VCA_SUM2,/BBD 2/VCA_SUM2,20.145,42.37,Estimated; locate actual screw on body,Preset low resistance 1–2 before mounting; iterative acoustic/electrical decay; monitor TP23
+RV301,3,Output balance,20k,/BBD 3/OUT2_3,/BBD 3/BBD_TP3,/BBD 3/OUT1_3,68.065,81.695,Estimated; locate actual screw on body,"Minimize clock ripple at TP31, no input"
+RV302,3,Clock ratio offset,100k,VPLUS,/BBD 3/CLK_OFFSET3,VMINUS,57.495,85.47,Estimated; locate actual screw on body,Set TP32 / TP42 ratio at ROOM SIZE CW
+RV303,3,Clock ratio gain,100k,GND,/BBD 3/CLK_GAIN3,/BBD 3/CLK_GAIN3,57.495,78.75,Estimated; locate actual screw on body,Set TP32 / TP42 ratio at ROOM SIZE 11 o’clock
+RV304,3,Feedback gain,2M,/BBD 3/VCA_RAW3,/BBD 3/VCA_SUM3,/BBD 3/VCA_SUM3,68.065,75.6,Estimated; locate actual screw on body,Preset low resistance 1–2 before mounting; iterative acoustic/electrical decay; monitor TP33
+RV401,4,Output balance,20k,/BBD 4/OUT2_4,/BBD 4/BBD_TP4,/BBD 4/OUT1_4,16.812,71.8,Estimated; locate actual screw on body,"Minimize clock ripple at TP41, no input"
+RV404,4,Feedback gain,2M,/BBD 4/VCA_RAW4,/BBD 4/VCA_SUM4,/BBD 4/VCA_SUM4,23.675,75.79,Estimated; locate actual screw on body,Preset low resistance 1–2 before mounting; iterative acoustic/electrical decay; monitor TP43

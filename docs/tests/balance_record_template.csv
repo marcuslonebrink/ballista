@@ -1,0 +1,13 @@
+﻿unit_serial,phase,ch,trim,probe,f_ch_kHz,room_size,before_ripple_mVpp,after_ripple_mVpp,before_clock_component_dBV,after_clock_component_dBV,DC_V,scope_bandwidth,status,before_trace,after_trace,notes
+,Initial,1,RV101,TP11,,,,,,,,,NOT_RUN,,,
+,Initial,2,RV201,TP21,,,,,,,,,NOT_RUN,,,
+,Initial,3,RV301,TP31,,,,,,,,,NOT_RUN,,,
+,Initial,4,RV401,TP41,,,,,,,,,NOT_RUN,,,
+,After ratio and feedback,1,RV101,TP11,,,,,,,,,NOT_RUN,,,
+,After ratio and feedback,2,RV201,TP21,,,,,,,,,NOT_RUN,,,
+,After ratio and feedback,3,RV301,TP31,,,,,,,,,NOT_RUN,,,
+,After ratio and feedback,4,RV401,TP41,,,,,,,,,NOT_RUN,,,
+,Warm,1,RV101,TP11,,,,,,,,,NOT_RUN,,,
+,Warm,2,RV201,TP21,,,,,,,,,NOT_RUN,,,
+,Warm,3,RV301,TP31,,,,,,,,,NOT_RUN,,,
+,Warm,4,RV401,TP41,,,,,,,,,NOT_RUN,,,

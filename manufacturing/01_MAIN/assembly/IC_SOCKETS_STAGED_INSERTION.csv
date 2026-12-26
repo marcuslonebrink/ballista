@@ -1,0 +1,3 @@
+Installed_at_existing_refs,Quantity,Manufacturer,MPN,Package,Instruction
+"U5,U6,U11,U12,U13,U14,U21,U22,U23,U24",10,Mill-Max,110-44-308-41-001000,DIP-8 socket,Same footprint holes as corresponding IC; solder socket first then insert exact IC during approved staged test; quote socket and installation separately from IC
+"U1,U2,U3,U4",4,Mill-Max,110-44-314-41-001000,DIP-14 socket,Same footprint holes as corresponding IC; solder socket first then insert exact IC during approved staged test; quote socket and installation separately from IC

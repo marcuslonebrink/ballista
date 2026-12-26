@@ -1,0 +1,16 @@
+ref,function,x_mm,y_mm,hole_mm,status
+RV1,ROOM SIZE,20.65,26.25,7.2,CANDIDATE—exact part fit required
+RV4,DECAY,49.65,26.25,6.6,CANDIDATE—exact part fit required
+RV5,DRY/WET,78.65,26.25,6.6,CANDIDATE—exact part fit required
+RV2,INPUT GAIN,20.65,56.25,6.6,CANDIDATE—exact part fit required
+RV3,TONE,49.65,56.25,6.6,CANDIDATE—exact part fit required
+RV6,DECAY CV LVL,78.65,56.25,6.6,CANDIDATE—exact part fit required
+J3,AUDIO IN,20.65,89.25,6.2,CANDIDATE—exact part fit required
+J2,ROOM SIZE CV,49.65,89.25,6.2,CANDIDATE—exact part fit required
+J1,DECAY CV,78.65,89.25,6.2,CANDIDATE—exact part fit required
+J4,WET OUT,34.65,109.25,6.2,CANDIDATE—exact part fit required
+J5,MIX OUT,64.65,109.25,6.2,CANDIDATE—exact part fit required
+RACK1,M3 rack fixing,7.5,3,3.4,DOEPFER GRID candidate
+RACK2,M3 rack fixing,93.86,3,3.4,DOEPFER GRID candidate
+RACK3,M3 rack fixing,7.5,125.5,3.4,DOEPFER GRID candidate
+RACK4,M3 rack fixing,93.86,125.5,3.4,DOEPFER GRID candidate

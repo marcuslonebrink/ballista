@@ -1,0 +1,44 @@
+ref,pin,function,net,rear_x_mm,rear_y_mm,access
+J6,1,RAW -12 V,/Power and decoupling/RAW_MINUS,8.752,94.08,Pad/lead or safe breakout only; verify access before energizing
+J6,2,RAW -12 V,/Power and decoupling/RAW_MINUS,6.213,94.08,Pad/lead or safe breakout only; verify access before energizing
+J6,3,GND,GND,8.752,91.54,Pad/lead or safe breakout only; verify access before energizing
+J6,4,GND,GND,6.213,91.54,Pad/lead or safe breakout only; verify access before energizing
+J6,5,GND,GND,8.752,89.0,Pad/lead or safe breakout only; verify access before energizing
+J6,6,GND,GND,6.213,89.0,Pad/lead or safe breakout only; verify access before energizing
+J6,7,GND,GND,8.752,86.46,Pad/lead or safe breakout only; verify access before energizing
+J6,8,GND,GND,6.213,86.46,Pad/lead or safe breakout only; verify access before energizing
+J6,9,RAW +12 V,/Power and decoupling/RAW_PLUS,8.752,83.92,Pad/lead or safe breakout only; verify access before energizing
+J6,10,RAW +12 V,/Power and decoupling/RAW_PLUS,6.213,83.92,Pad/lead or safe breakout only; verify access before energizing
+U30,1,Regulator input VPLUS,VPLUS,25.54,98.688,Pad/lead or safe breakout only; verify access before energizing
+U30,2,GND,GND,23.0,98.688,Pad/lead or safe breakout only; verify access before energizing
+U30,3,V5,V5,20.46,98.688,Pad/lead or safe breakout only; verify access before energizing
+C4,1,VPLUS,VPLUS,30.025,108.173,Pad/lead or safe breakout only; verify access before energizing
+C4,2,GND,GND,30.025,106.173,Pad/lead or safe breakout only; verify access before energizing
+C5,1,GND (+ terminal),GND,32.61,98.61,Pad/lead or safe breakout only; verify access before energizing
+C5,2,VMINUS (- terminal),VMINUS,32.61,96.61,Pad/lead or safe breakout only; verify access before energizing
+C32,1,V5,V5,25.065,107.173,Pad/lead or safe breakout only; verify access before energizing
+C32,2,GND,GND,23.065,107.173,Pad/lead or safe breakout only; verify access before energizing
+R19,1,After positive diode,/Power and decoupling/POS_D,19.895,105.923,Pad/lead or safe breakout only; verify access before energizing
+R19,2,VPLUS,VPLUS,9.735,105.923,Pad/lead or safe breakout only; verify access before energizing
+R20,1,After negative diode,/Power and decoupling/NEG_D,25.46,84.87,Pad/lead or safe breakout only; verify access before energizing
+R20,2,VMINUS,VMINUS,15.3,84.87,Pad/lead or safe breakout only; verify access before energizing
+U11,3,BBD input bias,/BBD 1/BBD_IN1,79.81,16.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U11,4,VGG,/BBD 1/VGG1,79.81,14.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U11,5,BBD VDD,V5,72.19,14.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U11,6,CP2 optional probe,/BBD 1/CP2_1,72.19,16.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U21,4,Clock CP2 alternate,/BBD 1/CP2_1,65.31,14.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U12,3,BBD input bias,/BBD 2/BBD_IN2,40.81,16.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U12,4,VGG,/BBD 2/VGG2,40.81,14.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U12,5,BBD VDD,V5,33.19,14.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U12,6,CP2 optional probe,/BBD 2/CP2_2,33.19,16.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U22,4,Clock CP2 alternate,/BBD 2/CP2_2,26.31,14.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U13,3,BBD input bias,/BBD 3/BBD_IN3,79.81,56.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U13,4,VGG,/BBD 3/VGG3,79.81,54.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U13,5,BBD VDD,V5,72.19,54.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U13,6,CP2 optional probe,/BBD 3/CP2_3,72.19,56.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U23,4,Clock CP2 alternate,/BBD 3/CP2_3,65.31,54.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U14,3,BBD input bias,/BBD 4/BBD_IN4,40.81,56.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U14,4,VGG,/BBD 4/VGG4,40.81,54.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U14,5,BBD VDD,V5,33.19,54.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U14,6,CP2 optional probe,/BBD 4/CP2_4,33.19,56.73,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"
+U24,4,Clock CP2 alternate,/BBD 4/CP2_4,26.31,54.19,"Socket pin/micrograbber fixed with power OFF, only if physically safe; prefer fixture"

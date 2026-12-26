@@ -1,0 +1,242 @@
+ref,kind,side,x_mm,y_mm,w_mm,h_mm,z0_mm,z1_mm,height_budget_mm,basis
+R8,R,B,12.37,115.295,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R9,R,B,12.37,111.925,5.14,3.05,27.2,36.7,9.5,formed lead budget
+U1,TL074,B,9.42,35.405,18.46,10.71,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+C1,C,B,28.4,98.535,7.75,4.05,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+C2,C,B,64.045,87.525,7.75,5.05,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R13,R,B,77.66,87.665,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R12,R,B,51.115,89.155,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C3,C,B,20.005,52.53,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+U2,TL074,B,53.42,35.405,18.46,10.71,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+R17,R,B,87.295,58.255,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R18,R,B,87.285,51.015,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R14,R,B,6.13,107.745,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R15,R,B,17.83,114.445,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R16,R,B,38.86,110.52,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R10,R,B,6.13,101.005,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R7,R,B,23.29,110.165,5.14,3.05,27.2,36.7,9.5,formed lead budget
+D1,D,B,12.94,98.095,9.77,2.55,27.2,31.7,4.5,horizontal diode lead form budget
+D2,D,B,20.42,100.965,2.55,9.77,27.2,31.7,4.5,horizontal diode lead form budget
+Q1,PNP_CBE,B,23.29,100.965,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+R11,R,B,6.13,104.375,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R64,R,B,90.9875,69.175,5.14,3.05,27.2,36.7,9.5,formed lead budget
+U3,TL074,B,9.42,76.495,18.46,10.71,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+R65,R,B,50.05,83.695,3.05,5.14,27.2,36.7,9.5,formed lead budget
+J8,SOCKET16,F,5.355,20.455,3.59,41.69,17.09,25.6,8.51,Samtec body nominal
+J10,SOCKET16,F,92.355,20.455,3.59,41.69,17.09,25.6,8.51,Samtec body nominal
+R101,R,B,7.115,87.525,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R102,R,B,5.37,90.895,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R103,R,B,16.635,49.855,3.05,5.14,27.2,36.7,9.5,formed lead budget
+U11,V3208D,B,17.295,20.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+C101,CP,B,28.2,31.985,5.6398,5.55,27.2,41.7,14.5,12.5 body candidate + stand-off/tolerance budget
+C102,C,B,28.2,37.855,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C103,C,B,25.375,16.725,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R104,R,B,9.895,51.565,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R105,R,B,32.845,50.555,5.14,3.05,27.2,36.7,9.5,formed lead budget
+RV101,TRIM,B,32.845,39.985,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+U21,V3102D,B,31.795,20.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+D101,D,B,37.955,10.745,2.55,9.77,27.2,31.7,4.5,horizontal diode lead form budget
+C104,C,B,42.925,21.105,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+Q101,NPN_CBE,B,32.845,15.005,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+R106,R,B,54.945,9.91,3.05,5.14,27.2,36.7,9.5,formed lead budget
+C105,C,B,28.375,23.985,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R107,R,B,51.575,12.365,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R108,R,B,44.195,12.275,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV102,TRIM,B,38.94,43.135,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+R109,R,B,47.565,12.275,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV103,TRIM,B,45.035,43.135,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+TP12,TP,B,28.325,20.615,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+C106,C,B,11.925,15.845,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R110,R,B,30.485,11.635,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C107,C,B,20.005,12.765,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+Q102,NPN_CBE,B,25.375,10.895,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+R111,R,B,6.465,17.085,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C108,C,B,10.425,23.915,6.55,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R112,R,B,49.835,17.825,5.14,3.05,27.2,36.7,9.5,formed lead budget
+U5,TL072,B,38.97,31.985,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+R113,R,B,44.195,17.735,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C109,C,B,20.73,32.035,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+TP11,TP,B,47.6348,53.835,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R114,R,B,40.825,15.375,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R115,R,B,40.825,9.915,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R116,R,B,11.525,10.385,3.05,5.14,27.2,36.7,9.5,formed lead budget
+Q103,NPN_CBE,B,14.895,10.015,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+RV104,TRIM,B,22.275,46.435,10.25,5.775,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+C110,C,B,23.03,92.895,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+TP13,TP,B,42.23,110.52,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R201,R,B,46.41,103.995,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R202,R,B,46.41,107.365,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R203,R,B,51.36,52.265,5.14,3.05,27.2,36.7,9.5,formed lead budget
+U12,V3208D,B,56.295,20.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+C201,CP,B,50.3352,21.195,5.6398,5.55,27.2,41.7,14.5,12.5 body candidate + stand-off/tolerance budget
+C202,C,B,72.2,34.855,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C203,C,B,64.375,16.725,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R204,R,B,87.92,34.635,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R205,R,B,87.92,40.095,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV201,TRIM,B,75.73,31.985,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+U22,V3102D,B,70.795,20.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+D201,D,B,65.64,31.985,9.77,2.55,27.2,31.7,4.5,horizontal diode lead form budget
+C204,C,B,81.925,21.105,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+Q201,NPN_CBE,B,84.085,15.995,5.51,4.79,27.2,35.2,8.0,TO-92 formed lead budget
+R206,R,B,87.92,45.555,3.05,5.14,27.2,36.7,9.5,formed lead budget
+C205,C,B,67.375,23.985,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R207,R,B,89.915,17.085,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R208,R,B,87.295,23.715,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV202,TRIM,B,81.825,29.175,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+R209,R,B,87.92,29.175,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV203,TRIM,B,81.825,39.745,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+TP22,TP,B,67.425,20.615,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+C206,C,B,78.715,12.765,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R210,R,B,58.315,11.635,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C207,C,B,63.775,11.355,7.75,5.05,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+Q202,NPN_CBE,B,58.665,15.005,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+R211,R,B,84.085,12.625,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C208,C,B,71.845,12.765,6.55,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R212,R,B,55.295,15.375,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R213,R,B,42.1748,53.835,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C209,C,B,64.29,47.4052,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+TP21,TP,B,72.2,42.325,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R214,R,B,53.045,55.635,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R215,R,B,38.8048,55.375,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R216,R,B,81.825,52.095,5.14,3.05,27.2,36.7,9.5,formed lead budget
+Q203,NPN_CBE,B,51.465,46.435,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+RV204,TRIM,B,75.73,42.555,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+C210,C,B,50.925,27.065,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+TP23,TP,B,71.845,56.725,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R301,R,B,14.96,104.335,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R302,R,B,17.83,111.075,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R303,R,B,17.57,92.895,5.14,3.05,27.2,36.7,9.5,formed lead budget
+U13,V3208D,B,17.295,60.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+C301,CP,B,32.845,54.965,5.6398,5.55,27.2,41.7,14.5,12.5 body candidate + stand-off/tolerance budget
+C302,C,B,20.73,71.985,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C303,C,B,25.375,56.725,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R304,R,B,28.75,106.275,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R305,R,B,32.12,106.275,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV301,TRIM,B,28.4,87.17,10.25,5.775,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+U23,V3102D,B,31.795,60.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+D301,D,B,9.915,57.025,9.77,2.55,27.2,31.7,4.5,horizontal diode lead form budget
+C304,C,B,42.975,57.205,6.55,15.55,27.2,42.2,15.0,510pF 13.5 body candidate + mounting budget
+Q301,NPN_CBE,B,11.465,59.895,5.51,4.79,27.2,35.2,8.0,TO-92 formed lead budget
+R306,R,B,13.265,49.855,3.05,5.14,27.2,36.7,9.5,formed lead budget
+C305,C,B,28.375,63.985,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R307,R,B,23.29,113.535,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R308,R,B,28.75,111.735,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV302,TRIM,B,38.97,90.945,10.25,5.775,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+R309,R,B,32.12,111.735,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV303,TRIM,B,38.97,84.225,10.25,5.775,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+TP32,TP,B,28.325,60.615,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+C306,C,B,6.555,68.425,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R310,R,B,6.05,81.955,3.05,5.14,27.2,36.7,9.5,formed lead budget
+C307,C,B,11.925,65.005,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+Q302,NPN_CBE,B,6.355,62.595,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+R311,R,B,6.05,76.495,3.05,5.14,27.2,36.7,9.5,formed lead budget
+C308,C,B,28.2,71.985,6.55,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R312,R,B,41.93,97.04,5.14,3.05,27.2,36.7,9.5,formed lead budget
+U6,TL072,B,38.97,73.075,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+R313,R,B,36.47,97.04,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C309,C,B,25.375,53.355,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+TP31,TP,B,34.23,93.265,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R314,R,B,36.47,100.41,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R315,R,B,35.49,107.15,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R316,R,B,35.49,110.52,3.05,5.14,27.2,36.7,9.5,formed lead budget
+Q303,NPN_CBE,B,28.4,93.265,5.51,4.79,27.2,35.2,8.0,TO-92 formed lead budget
+RV304,TRIM,B,28.4,81.075,10.25,5.775,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+C310,C,B,20.33,87.525,7.75,5.05,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+TP33,TP,B,42.23,113.89,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R401,R,B,60.98,97.685,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R402,R,B,60.98,94.315,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R403,R,B,58.585,90.945,5.14,3.05,27.2,36.7,9.5,formed lead budget
+U4,TL074,B,53.42,76.495,18.46,10.71,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+U14,V3208D,B,56.295,60.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+C401,CP,B,58.505,54.8752,5.55,5.6398,27.2,41.7,14.5,12.5 body candidate + stand-off/tolerance budget
+C402,C,B,56.82,51.5052,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C403,C,B,64.375,56.725,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R404,R,B,72.2,86.545,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R405,R,B,85.1575,77.655,3.05,5.14,27.2,36.7,9.5,formed lead budget
+RV401,TRIM,B,79.0625,71.985,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+U24,V3102D,B,70.795,60.835,10.71,10.83,27.2,37.2,10.0,DIP socket + DIP envelope assumption
+D401,D,B,68.9725,71.985,9.77,2.55,27.2,31.7,4.5,horizontal diode lead form budget
+C404,C,B,81.925,61.105,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+Q401,NPN_CBE,B,85.1575,69.175,5.51,4.79,27.2,35.2,8.0,TO-92 formed lead budget
+R406,R,B,90.6175,75.915,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C405,C,B,67.375,63.985,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+R407,R,B,84.125,83.115,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R408,R,B,88.5275,79.285,5.14,3.05,27.2,36.7,9.5,formed lead budget
+TP42,TP,B,67.425,60.615,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+C406,C,B,75.73,55.465,7.75,5.05,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R410,R,B,85.1575,74.285,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C407,C,B,50.925,65.005,5.05,7.75,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+Q402,NPN_CBE,B,51.185,59.175,4.79,5.51,27.2,35.2,8.0,TO-92 formed lead budget
+R411,R,B,83.8,55.645,3.05,5.14,27.2,36.7,9.5,formed lead budget
+C408,C,B,67.66,49.855,7.75,6.55,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+R412,R,B,87.295,63.715,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R413,R,B,90.665,65.805,5.14,3.05,27.2,36.7,9.5,formed lead budget
+C409,C,B,67.66,46.435,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+TP41,TP,B,65.6025,71.985,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R414,R,B,90.9875,72.545,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R415,R,B,89.585,82.655,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R416,R,B,66.4675,92.895,5.14,3.05,27.2,36.7,9.5,formed lead budget
+Q403,NPN_CBE,B,78.295,82.555,5.51,4.79,27.2,35.2,8.0,TO-92 formed lead budget
+RV404,TRIM,B,72.2,75.975,5.775,10.25,27.2,37.7,10.5,"Vishay T93YA 9.7±.5 body, mounting budget .3"
+C410,C,B,49.54,93.165,7.75,5.05,27.2,39.2,12.0,film capacitor conservative height budget; exact suffix/height not locked
+TP43,TP,B,54.925,110.735,3.05,3.05,27.2,28.2,1.0,bare test pad (no separate installed post); solder envelope assumption
+R521,R,B,40.95,103.78,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R522,R,B,23.29,106.795,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R531,R,B,58.295,110.735,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R532,R,B,62.4802,112.4148,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R541,R,B,35.49,103.78,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R542,R,B,28.4,102.905,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R601,R,B,14.2,92.635,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R602,R,B,5.37,94.265,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R603,R,B,10.83,90.945,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R604,R,B,7.48,97.635,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R605,R,B,41.93,100.41,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R606,R,B,40.95,107.15,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R607,R,B,51.87,105.275,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R608,R,B,48.78,98.535,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R609,R,B,14.96,100.965,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R610,R,B,14.96,107.705,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R611,R,B,11.59,106.465,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R612,R,B,11.59,101.005,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R613,R,B,52.15,98.535,5.14,3.05,27.2,36.7,9.5,formed lead budget
+R614,R,B,57.61,96.1148,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R615,R,B,56.525,105.275,3.05,5.14,27.2,36.7,9.5,formed lead budget
+R616,R,B,54.435,101.905,5.14,3.05,27.2,36.7,9.5,formed lead budget
+J6,IDC10,B,85.1575,86.545,10.985,21.41,27.2,36.45,9.25,manufacturer height 9.1±.15
+D3,D,B,82.485,108.275,12.91,3.25,27.2,31.7,4.5,horizontal diode lead form budget
+R19,R,B,77.68,112.6475,12.31,3.05,27.2,31.2,4.0,formed lead budget
+D4,D,B,71.9275,94.965,12.91,3.25,27.2,31.7,4.5,horizontal diode lead form budget
+R20,R,B,72.115,91.595,12.31,3.05,27.2,31.2,4.0,formed lead budget
+C4,CP,B,65.8502,112.6475,5.55,5.6398,27.2,41.7,14.5,12.5 body candidate + stand-off/tolerance budget
+C5,CP,B,63.265,103.085,5.55,5.6398,27.2,41.7,14.5,12.5 body candidate + stand-off/tolerance budget
+C6,C,B,59.895,101.5748,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C7,C,B,61.665,109.0448,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+U30,L7805ABV,B,70.375,105.4125,10.55,5.675,27.2,46.2,19.0,"15.75 body max + up to 3.25 formed height budget, ST datasheet"
+C26,C,B,67.585,98.535,6.13,4.23,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C29,C,B,75.075,99.125,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C32,CP,B,71.7202,112.6475,5.6398,5.55,27.2,41.7,14.5,12.5 body candidate + stand-off/tolerance budget
+C701,C,B,12.575,46.485,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C702,C,B,12.575,31.985,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C703,C,B,56.575,46.485,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C704,C,B,56.575,31.985,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C705,C,B,12.575,87.575,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C706,C,B,12.575,73.075,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C707,C,B,56.575,87.575,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C708,C,B,56.575,73.075,7.15,3.05,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C709,C,B,50.05,35.135,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C710,C,B,35.55,32.515,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C711,C,B,50.05,76.225,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+C712,C,B,35.55,73.605,3.05,7.15,27.2,36.2,9.0,disc/ceramic maximum mounting envelope assumption
+RV1,panel control,F,11.975,19.814999999999998,13.8,12.87,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+RV4,panel control,F,42.125,19.725,15.05,13.75,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+RV5,panel control,F,71.125,19.725,15.05,13.75,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+RV2,panel control,F,13.125,49.725,15.05,13.75,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+RV3,panel control,F,42.125,49.725,15.05,13.75,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+RV6,panel control,F,71.125,49.725,15.05,13.75,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+J3,panel control,F,15.625,81.325,10.05,14.45,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+J2,panel control,F,44.625,81.325,10.05,14.45,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+J1,panel control,F,73.625,81.325,10.05,14.45,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+J4,panel control,F,29.625,101.325,10.05,14.45,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+J5,panel control,F,59.625,101.325,10.05,14.45,2,12,10,nominal PCB-front to panel-back support height; shaft separate
+J7,header housing,B,5.880000000000001,20.98,2.54,40.64,13.6,16.14,2.54,Samtec nominal housing; terminal mating pins modeled in connector stack clearance calculation
+J9,header housing,B,92.88000000000001,20.98,2.54,40.64,13.6,16.14,2.54,Samtec nominal housing; terminal mating pins modeled in connector stack clearance calculation

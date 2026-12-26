@@ -1,0 +1,13 @@
+ref,channel,function,net,rear_x_mm,rear_y_mm,method
+TP11,1,BBD balance wiper,/BBD 1/BBD_TP1,49.49,47.11,AC/DC scope; minimize residual clock
+TP12,1,Clock CP1,/BBD 1/CP1_1,68.8,13.89,10x scope; measure single phase period
+TP13,1,VCA raw output,/BBD 1/VCA_RAW1,54.895,103.795,DC-coupled scope; raw VCA includes DC
+TP21,2,BBD balance wiper,/BBD 2/BBD_TP2,24.925,35.6,AC/DC scope; minimize residual clock
+TP22,2,Clock CP1,/BBD 2/CP1_2,29.7,13.89,10x scope; measure single phase period
+TP23,2,VCA raw output,/BBD 2/VCA_RAW2,25.28,50.0,DC-coupled scope; raw VCA includes DC
+TP31,3,BBD balance wiper,/BBD 3/BBD_TP3,62.895,86.54,AC/DC scope; minimize residual clock
+TP32,3,Clock CP1,/BBD 3/CP1_3,68.8,53.89,10x scope; measure single phase period
+TP33,3,VCA raw output,/BBD 3/VCA_RAW3,54.895,107.165,DC-coupled scope; raw VCA includes DC
+TP41,4,BBD balance wiper,/BBD 4/BBD_TP4,31.523,65.26,AC/DC scope; minimize residual clock
+TP42,4,Clock CP1,/BBD 4/CP1_4,29.7,53.89,10x scope; measure single phase period
+TP43,4,VCA raw output,/BBD 4/VCA_RAW4,42.2,104.01,DC-coupled scope; raw VCA includes DC

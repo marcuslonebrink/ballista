@@ -1,0 +1,14 @@
+﻿Ref,MPN,Side,Anchor_X_mm,Anchor_Y_mm,Rotation_KiCad_deg,Primary_pad,Primary_pad_X_mm,Primary_pad_Y_mm,Primary_pad_net,Footprint,Assembly
+J1,WQP518MA,top,176.000000,-134.519999,0.000000,S,176.0,-134.519999,GND,Ballista:QingPu_WQP518MA_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+J2,WQP518MA,top,147.000000,-134.519999,0.000000,S,147.0,-134.519999,GND,Ballista:QingPu_WQP518MA_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+J3,WQP518MA,top,118.000000,-134.519999,0.000000,S,118.0,-134.519999,GND,Ballista:QingPu_WQP518MA_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+J4,WQP518MA,top,132.000000,-154.519999,0.000000,S,132.0,-154.519999,GND,Ballista:QingPu_WQP518MA_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+J5,WQP518MA,top,162.000000,-154.519999,0.000000,S,162.0,-154.519999,GND,Ballista:QingPu_WQP518MA_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+J7,TSW-116-07-G-S,bottom,104.500000,-74.000000,180.000000,1,104.5,-74.0,ROOM_SIZE_W_C,Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical,THT; pins and assembly drawing authoritative; check actual part orientation
+J9,TSW-116-07-G-S,bottom,191.500000,-74.000000,180.000000,1,191.5,-74.0,GND,Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical,THT; pins and assembly drawing authoritative; check actual part orientation
+RV1,RD901F-40-15F-B10K-0057,top,110.500000,-75.500000,0.000000,1,110.5,-75.5,ROOM_SIZE_CCW_C,Ballista:Alpha_RD901F_CASE_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+RV2,"R0904N-B100K,L-25KQ/LWS",top,118.000000,-108.000000,0.000000,1,115.5,-113.5,GND,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+RV3,"R0904N-B1M,L-25KQ/LWS",top,147.000000,-108.000000,0.000000,1,144.5,-113.5,TONE_CCW_C,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+RV4,"R0904N-B100K,L-25KQ/LWS",top,147.000000,-78.000000,0.000000,1,144.5,-83.5,DECAY_CCW_C,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+RV5,"R0904N-B100K,L-25KQ/LWS",top,176.000000,-78.000000,0.000000,1,173.5,-83.5,DRY_BUF_C,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
+RV6,"R0904N-B100K,L-25KQ/LWS",top,176.000000,-108.000000,0.000000,1,173.5,-113.5,GND,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM,THT; pins and assembly drawing authoritative; check actual part orientation
