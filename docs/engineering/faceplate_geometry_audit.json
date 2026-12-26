@@ -1,0 +1,10 @@
+{
+  "nominal_DXF_matches_Excellon_and_holes_csv": true,
+  "outline_mm": [
+    101.3,
+    128.5
+  ],
+  "holes": 15,
+  "front_controls_match_approved_layout": 11,
+  "physical_fit_verified": false
+}

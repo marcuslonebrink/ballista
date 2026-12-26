@@ -1,0 +1,245 @@
+ref,kind,value,footprint
+R8,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R9,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U1,TL074,TL074,Package_DIP:DIP-14_W7.62mm_Socket
+C1,C,33nF film,Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+C2,C,2.2nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+R13,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R12,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C3,C,2.2nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+U2,TL074,TL074,Package_DIP:DIP-14_W7.62mm_Socket
+R17,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R18,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R14,R,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R15,R,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R16,R,360k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R10,R,470k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R7,R,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+D1,D,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D2,D,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+Q1,PNP_CBE,BC558C,Package_TO_SOT_THT:TO-92_Inline
+R11,R,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R64,R,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U3,TL074,TL074,Package_DIP:DIP-14_W7.62mm_Socket
+R65,R,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV1,POT_CASE,10k lin,Ballista:Alpha_RD901F_CASE_PRELIM
+RV2,POT_CASE,100k lin,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM
+RV3,POT_CASE,1M lin,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM
+RV4,POT_CASE,100k lin,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM
+RV5,POT_CASE,100k lin,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM
+RV6,POT_CASE,100k lin,Ballista:SongHuei_R0904N_KQ_CASE_PRELIM
+J1,JACK_TS_SW,DECAY CV,Ballista:QingPu_WQP518MA_PRELIM
+J2,JACK_TS_SW,ROOM SIZE CV,Ballista:QingPu_WQP518MA_PRELIM
+J3,JACK_TS_SW,AUDIO IN,Ballista:QingPu_WQP518MA_PRELIM
+J4,JACK_TS_SW,WET OUT,Ballista:QingPu_WQP518MA_PRELIM
+J5,JACK_TS_SW,MIX OUT,Ballista:QingPu_WQP518MA_PRELIM
+J7,HEADER16,HEADER16,Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical
+J8,SOCKET16,SOCKET16,Connector_PinSocket_2.54mm:PinSocket_1x16_P2.54mm_Vertical
+J9,HEADER16,HEADER16,Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical
+J10,SOCKET16,SOCKET16,Connector_PinSocket_2.54mm:PinSocket_1x16_P2.54mm_Vertical
+R101,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R102,R,47k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R103,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U11,V3208D,V3208D,Package_DIP:DIP-8_W7.62mm_Socket
+C101,CP,3.3uF 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C102,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C103,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R104,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R105,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV101,TRIM,20k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+U21,V3102D,V3102D,Package_DIP:DIP-8_W7.62mm_Socket
+D101,D,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+C104,C,330pF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+Q101,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R106,R,6.2k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C105,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R107,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R108,R,330k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV102,TRIM,100k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+R109,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV103,TRIM,100k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+TP12,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+C106,C,1nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+R110,R,20k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C107,C,470pF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+Q102,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R111,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C108,C,1uF film,Capacitor_THT:C_Rect_L7.2mm_W6.0mm_P5.00mm
+R112,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U5,TL072,TL072,Package_DIP:DIP-8_W7.62mm_Socket
+R113,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C109,C,100pF C0G,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+TP11,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R114,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R115,R,330,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R116,R,1.5M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Q103,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+RV104,TRIM,2M,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+C110,C,220nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+TP13,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R201,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R202,R,47k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R203,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U12,V3208D,V3208D,Package_DIP:DIP-8_W7.62mm_Socket
+C201,CP,3.3uF 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C202,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C203,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R204,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R205,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV201,TRIM,20k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+U22,V3102D,V3102D,Package_DIP:DIP-8_W7.62mm_Socket
+D201,D,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+C204,C,390pF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+Q201,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R206,R,6.2k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C205,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R207,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R208,R,330k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV202,TRIM,100k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+R209,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV203,TRIM,100k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+TP22,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+C206,C,1nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+R210,R,20k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C207,C,470pF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+Q202,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R211,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C208,C,1uF film,Capacitor_THT:C_Rect_L7.2mm_W6.0mm_P5.00mm
+R212,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R213,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C209,C,100pF C0G,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+TP21,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R214,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R215,R,330,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R216,R,1.5M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Q203,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+RV204,TRIM,2M,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+C210,C,220nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+TP23,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R301,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R302,R,47k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R303,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U13,V3208D,V3208D,Package_DIP:DIP-8_W7.62mm_Socket
+C301,CP,3.3uF 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C302,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C303,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R304,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R305,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV301,TRIM,20k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+U23,V3102D,V3102D,Package_DIP:DIP-8_W7.62mm_Socket
+D301,D,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+C304,C,510pF film,Ballista:Film_L14.5_W5.5_P10.00_PRELIM
+Q301,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R306,R,6.2k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C305,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R307,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R308,R,330k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV302,TRIM,100k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+R309,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV303,TRIM,100k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+TP32,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+C306,C,1nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+R310,R,20k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C307,C,470pF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+Q302,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R311,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C308,C,1uF film,Capacitor_THT:C_Rect_L7.2mm_W6.0mm_P5.00mm
+R312,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U6,TL072,TL072,Package_DIP:DIP-8_W7.62mm_Socket
+R313,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C309,C,100pF C0G,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+TP31,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R314,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R315,R,330,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R316,R,1.5M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Q303,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+RV304,TRIM,2M,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+C310,C,220nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+TP33,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R401,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R402,R,47k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R403,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+U4,TL074,TL074,Package_DIP:DIP-14_W7.62mm_Socket
+U14,V3208D,V3208D,Package_DIP:DIP-8_W7.62mm_Socket
+C401,CP,3.3uF 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C402,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C403,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R404,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R405,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+RV401,TRIM,20k,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+U24,V3102D,V3102D,Package_DIP:DIP-8_W7.62mm_Socket
+D401,D,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+C404,C,560pF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+Q401,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R406,R,6.2k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C405,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+R407,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R408,R,39k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+TP42,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+C406,C,1nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+R410,R,20k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C407,C,470pF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+Q402,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+R411,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C408,C,1uF film,Capacitor_THT:C_Rect_L7.2mm_W6.0mm_P5.00mm
+R412,R,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R413,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+C409,C,100pF C0G,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+TP41,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R414,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R415,R,330,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R416,R,1.5M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Q403,NPN_CBE,BC548C,Package_TO_SOT_THT:TO-92_Inline
+RV404,TRIM,2M,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical
+C410,C,220nF film,Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2
+TP43,TP,TP,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+R521,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R522,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R531,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R532,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R541,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R542,R,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R601,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R602,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R603,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R604,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R605,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R606,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R607,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R608,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R609,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R610,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R611,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R612,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R613,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R614,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R615,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+R616,R,143k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+J6,IDC10,Eurorack 2x5,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+D3,D,1N5819,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+R19,R,10R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+D4,D,1N5819,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+R20,R,10R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+C4,CP,47uF 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C5,CP,47uF 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C6,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C7,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+#FLG04,FLAG,PWR_FLAG,
+#FLG05,FLAG,PWR_FLAG,
+#FLG06,FLAG,PWR_FLAG,
+U30,L7805ABV,L7805ABV,Package_TO_SOT_THT:TO-220-3_Vertical
+C26,C,330nF,Ballista:KEMET_C320_P2.54_PRELIM
+C29,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C32,CP,3.3uF 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C701,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C702,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C703,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C704,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C705,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C706,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C707,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C708,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C709,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C710,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C711,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+C712,C,100nF,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm

@@ -1,0 +1,128 @@
+{
+  "netlist_components": 241,
+  "schematic_logical_pins_and_board_matches": 687,
+  "intentionally_unconnected_switch_pads": [
+    [
+      "J4",
+      "TN"
+    ],
+    [
+      "J5",
+      "TN"
+    ]
+  ],
+  "unchanged_values_footprints_and_nets": true,
+  "unchanged_physical_pads_and_placement": true,
+  "changed_track_nets": [
+    "/BBD 2/OUT1_2",
+    "MIX_OUT"
+  ],
+  "changed_segments_removed": 90,
+  "changed_segments_added": 141,
+  "reference_designators_mounted": 229,
+  "installed_main": 216,
+  "installed_panel": 13,
+  "distinct_candidate_mpn": 50,
+  "statuses": {
+    "LISTED_MPN": 172,
+    "LISTED_MPN_ORIGINAL_FAMILY": 4,
+    "DATASHEET_CANDIDATE": 31,
+    "ORIGINAL_MPN_SUPPLY_HOLD": 1,
+    "EXACT_ORIGINAL_MPN_LISTED": 5,
+    "SUPPLIER_CANDIDATE": 8,
+    "ALTERNATIVE_HOLD": 5,
+    "PCB_ONLY": 15,
+    "MARKETPLACE_SUPPLY_HOLD": 1,
+    "TURNKEY_SOURCING_CANDIDATE": 2
+  },
+  "clock_pairs": 4,
+  "timing_capacitors_pf": [
+    330,
+    390,
+    510,
+    560
+  ],
+  "trim_count": 14,
+  "feedback_matrix_signs": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  ],
+  "feedback_resistor_ohms": 143000,
+  "mated_board_pins": 32,
+  "regulator_and_diode_polarity_pin_checks": "PASS",
+  "drc": {
+    "DRC_MAIN_014.json": {
+      "violations": 0,
+      "unconnected": 0,
+      "ignored_checks": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "DRC_PANEL_014.json": {
+      "violations": 0,
+      "unconnected": 0,
+      "ignored_checks": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "DRC_MAIN_STRICT_014.json": {
+      "violations": 0,
+      "unconnected": 0,
+      "ignored_checks": [
+        "missing_courtyard",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "DRC_PANEL_STRICT_014.json": {
+      "violations": 0,
+      "unconnected": 0,
+      "ignored_checks": [
+        "missing_courtyard",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    }
+  },
+  "erc": {
+    "violations": 0,
+    "ignored_checks": [
+      "single_global_label",
+      "four_way_junction",
+      "simulation_model_issue",
+      "footprint_filter"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "fresh_netlist_matches_014": true,
+  "logical_pin_matches_including_2_intentional_NC": 687,
+  "intentional_NC": [
+    [
+      "J4",
+      "TN"
+    ],
+    [
+      "J5",
+      "TN"
+    ]
+  ],
+  "physical_components_including_tp": 241,
+  "trim_count": 14,
+  "tp_count": 12,
+  "power_additional_probe_rows": 43,
+  "board_geometry_mm": [
+    96,
+    112
+  ],
+  "rear_lateral_transform": "rear x = 96 - front-local x; top unchanged",
+  "calibration_state": "NOT RUN (no hardware)",
+  "design_modified": false
+}

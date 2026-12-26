@@ -1,0 +1,13 @@
+{
+  "width_mm": 101.3,
+  "height_mm": 128.5,
+  "holes": 15,
+  "ink_raster_pitch_mm": 0.02,
+  "ink_region_count": 13796,
+  "exact_bitmap_roundtrip": true,
+  "ink_pixel_count": 678256,
+  "min_outline_clearance_mm": 1.67,
+  "min_hole_clearance_mm": 3.8835,
+  "ink_pixel_fraction_removed_by_0p15mm_opening": 0.010796808284777429,
+  "warning": "Small serif tips and other features flagged; factory print DFM and actual proof required. Black positive SVG means white ink. No automatic artwork modification."
+}

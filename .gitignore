@@ -1,0 +1,31 @@
+# KiCad local settings, locks and backup copies
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+_autosave-*
+~*.lck
+*.lck
+fp-info-cache
+*.bak
+*.tmp
+*~
+# Generated files and local settings
+/build/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.zip
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+/simulation/016A/results/
+/simulation/016A/audio/
+/simulation/016A/plots/
+/simulation/016A/models/generated/
+/simulation/016A/evidence/pin_to_sim_node.csv
